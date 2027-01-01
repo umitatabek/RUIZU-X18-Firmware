@@ -4,12 +4,12 @@
 
 ## Taban Alınan Firmware
 
-Bu özel sürüm, cihazın üzerinde gelen eski fabrika firmware'i yerine **RUIZU X18 Bluetooth 4.1 için yayımlanan daha güncel (en son) firmware sürümü** (`RUIZU X18 Bluetooth 4.1.fw`) taban alınarak hazırlanmıştır. Yapılan tüm yazı tipi ve arayüz düzenlemeleri bu en güncel firmware üzerine uygulanmıştır.
+Bu özel sürüm, cihazın üzerinde gelen eski fabrika firmware'i yerine **RUIZU X18'in güncel 2019-05-21 (V1.14) firmware dosyası** (`RUIZU X18 Bluetooth 4.1.fw`) taban alınarak hazırlanmıştır. Yapılan tüm yazı tipi ve arayüz düzenlemeleri bu en güncel V1.14 sürümü üzerine uygulanmıştır.
 
 ## Yapılan Değişiklikler
 
-- **Büyük ve Kalın Sistem Yazı Tipi:** Orijinal güncel firmware içerisindeki ince/küçük sistem fontu (`UNICODE.FON`) büyütülüp kalınlaştırılarak menülerde ve listelerde çok daha rahat okunabilir hale getirildi.
-- **Büyük Şarkı Adı Görünümü:** Müzik çalma arayüzü (`music.ap` ve `music.sty`) düzenlenerek çalan parçanın adının ekranda daha büyük ve belirgin görünmesi sağlandı.
+- **Büyük ve Kalın Sistem Yazı Tipi:** Orijinal V1.14 firmware içerisindeki ince/küçük sistem fontu (`UNICODE.FON`) büyütülüp kalınlaştırılarak menülerde ve listelerde çok daha rahat okunabilir hale getirildi.
+- **Ekolayzer Görselinin Kaldırılması ve Büyük Şarkı Adı:** Müzik çalma ekranındaki (`music.ap` ve `music.sty`) gereksiz ekolayzer (equalizer) görseli kaldırıldı; bu sayede açılan geniş alana çalınan şarkının adı çok daha büyük fontlarla yerleştirildi.
 
 ## İndirme
 
