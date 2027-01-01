@@ -2,9 +2,13 @@
 
 **RUIZU X18 Bluetooth 4.1** MP3 çalar için ekran okunabilirliğini artırmak amacıyla hazırlanmış, büyütülmüş kalın yazı tipi ve büyük şarkı adı destekli özel firmware deposudur.
 
+## Taban Alınan Firmware
+
+Bu özel sürüm, cihazın üzerinde gelen eski fabrika firmware'i yerine **RUIZU X18 Bluetooth 4.1 için yayımlanan daha güncel (en son) firmware sürümü** (`RUIZU X18 Bluetooth 4.1.fw`) taban alınarak hazırlanmıştır. Yapılan tüm yazı tipi ve arayüz düzenlemeleri bu en güncel firmware üzerine uygulanmıştır.
+
 ## Yapılan Değişiklikler
 
-- **Büyük ve Kalın Sistem Yazı Tipi:** Orijinal firmware içerisindeki ince/küçük sistem fontu (`UNICODE.FON`) büyütülüp kalınlaştırılarak menülerde ve listelerde çok daha rahat okunabilir hale getirildi.
+- **Büyük ve Kalın Sistem Yazı Tipi:** Orijinal güncel firmware içerisindeki ince/küçük sistem fontu (`UNICODE.FON`) büyütülüp kalınlaştırılarak menülerde ve listelerde çok daha rahat okunabilir hale getirildi.
 - **Büyük Şarkı Adı Görünümü:** Müzik çalma arayüzü (`music.ap` ve `music.sty`) düzenlenerek çalan parçanın adının ekranda daha büyük ve belirgin görünmesi sağlandı.
 
 ## İndirme
